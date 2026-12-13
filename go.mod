@@ -1,6 +1,6 @@
 module github.com/crgimenes/linefire
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/crgimenes/devengine v0.0.20
@@ -8,7 +8,7 @@ require (
 	github.com/crgimenes/gion v0.0.13
 	github.com/crgimenes/minigui v0.1.17
 	github.com/crgimenes/native v0.1.18
-	github.com/hajimehoshi/ebiten/v2 v2.10.6
+	github.com/hajimehoshi/ebiten/v2 v2.10.7
 )
 
 require (
@@ -20,9 +20,9 @@ require (
 	github.com/hajimehoshi/go-mp3 v0.3.4 // indirect
 	github.com/jfreymuth/pulse v0.1.3 // indirect
 	github.com/srwiley/rasterx v0.0.0-20261128054241-78f2104be592 // indirect
-	golang.org/x/image v0.48.0 // indirect
+	golang.org/x/image v0.49.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/term v0.48.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/term v0.49.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
