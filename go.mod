@@ -3,11 +3,11 @@ module github.com/crgimenes/linefire
 go 1.27.5
 
 require (
-	github.com/crgimenes/devengine v0.0.20
+	github.com/crgimenes/devengine v0.0.22
 	github.com/crgimenes/filo v0.1.6
-	github.com/crgimenes/gion v0.0.13
-	github.com/crgimenes/minigui v0.1.18
-	github.com/crgimenes/native v0.1.18
+	github.com/crgimenes/gion v0.0.15
+	github.com/crgimenes/minigui v0.1.20
+	github.com/crgimenes/native v0.1.19
 	github.com/hajimehoshi/ebiten/v2 v2.10.7
 )
 
